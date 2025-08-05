@@ -1,0 +1,126 @@
+--- LOG EM 2025-08-05 08:37:32 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:38:02 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:38:32 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:39:02 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:39:32 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:40:02 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:40:47 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:41:17 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:41:47 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:42:17 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:42:47 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:43:17 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:43:47 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:44:40 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:45:10 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:45:40 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:46:10 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:46:40 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:47:10 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:47:53 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:48:23 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:49:14 ---
+Nenhuma atividade de publisher registrada no último minuto.
+
+--- LOG EM 2025-08-05 08:49:44 ---
+Tópico: servidor/temperatura | Último Dado: 72.65 °C
+
+--- LOG EM 2025-08-05 08:50:14 ---
+Tópico: servidor/temperatura | Último Dado: 42.31 °C
+
+--- LOG EM 2025-08-05 08:50:44 ---
+Tópico: servidor/temperatura | Último Dado: 24.51 °C
+
+--- LOG EM 2025-08-05 08:51:14 ---
+Tópico: servidor/temperatura | Último Dado: 32.18 °C
+
+--- LOG EM 2025-08-05 08:51:44 ---
+Tópico: servidor/temperatura | Último Dado: 33.29 °C
+
+--- LOG EM 2025-08-05 08:52:14 ---
+Tópico: servidor/temperatura | Último Dado: 38.24 °C
+
+--- LOG EM 2025-08-05 08:52:44 ---
+Tópico: servidor/temperatura | Último Dado: 32.29 °C
+
+--- LOG EM 2025-08-05 08:53:14 ---
+Tópico: servidor/temperatura | Último Dado: 65.85 °C
+
+--- LOG EM 2025-08-05 08:53:44 ---
+Tópico: servidor/temperatura | Último Dado: 78.58 °C
+
+--- LOG EM 2025-08-05 08:54:14 ---
+Tópico: servidor/temperatura | Último Dado: 68.15 °C
+
+--- LOG EM 2025-08-05 08:54:44 ---
+Tópico: servidor/temperatura | Último Dado: 51.2 °C
+
+--- LOG EM 2025-08-05 08:55:14 ---
+Tópico: servidor/temperatura | Último Dado: 41.48 °C
+
+--- LOG EM 2025-08-05 08:55:44 ---
+Tópico: servidor/temperatura | Último Dado: 66.62 °C
+
+--- LOG EM 2025-08-05 08:56:14 ---
+Tópico: servidor/temperatura | Último Dado: 33.77 °C
+
+--- LOG EM 2025-08-05 08:56:44 ---
+Tópico: servidor/temperatura | Último Dado: 21.9 °C
+
+--- LOG EM 2025-08-05 08:57:14 ---
+Tópico: servidor/temperatura | Último Dado: 37.41 °C
+
+--- LOG EM 2025-08-05 08:57:44 ---
+Tópico: servidor/temperatura | Último Dado: 50.0 °C
+
+--- LOG EM 2025-08-05 08:58:14 ---
+Tópico: servidor/temperatura | Último Dado: 42.21 °C
+
+--- LOG EM 2025-08-05 08:58:44 ---
+Tópico: servidor/temperatura | Último Dado: 33.81 °C
+
+--- LOG EM 2025-08-05 08:59:14 ---
+Tópico: servidor/temperatura | Último Dado: 70.29 °C
+
